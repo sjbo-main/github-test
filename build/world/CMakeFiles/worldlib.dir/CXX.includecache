@@ -1,0 +1,16 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/sjbo/Desktop/protofile/A-cpp-project/world/world.cpp
+world.h
+/home/sjbo/Desktop/protofile/A-cpp-project/world/world.h
+
+/home/sjbo/Desktop/protofile/A-cpp-project/world/world.h
+iostream
+-
+

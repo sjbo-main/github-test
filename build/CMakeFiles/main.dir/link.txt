@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/main.dir/main.cpp.o  -o main  -Wl,-rpath,/home/sjbo/Desktop/protofile/A-cpp-project/build/hello:/home/sjbo/Desktop/protofile/A-cpp-project/build/world hello/libhellolib.so world/libworldlib.so 
